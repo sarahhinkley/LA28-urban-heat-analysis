@@ -1,1 +1,58 @@
-# LA28-urban-heat-analysis
+# Urban Heat around Los Angeles 2028 Olympic Facilities
+<p align="center">
+<img width="678" height="452" alt="la28-olympics" src="https://github.com/user-attachments/assets/43a0f6da-1674-43b8-b439-5e4c481b7861" />
+</p>
+
+## About
+The analysis completed in this repository is intended to use Landsat surface temperature data to calculate the average surface temperature of the Los Angeles 2028 Summer Olympic facilities and compare them to the LA urban area's average. 
+
+This analysis seeks to answer these two questions: Which LA28 facilities sit in areas hotter or cooler than the Los Angeles urban area as a whole on a clear summer day, and by how much? How many degrees above or below the urban area’s average each facility is, on the same date?
+
+## Repository Overview
+- `LA28-urban-heat-analysis.ipynb`: Jupyter notebook containing all code, maps, and written interpretation.
+- `data/`: All data used in the analysis. This folder is listed in .gitignore.
+
+```
+LA28-urban-heat-analysis
+├── README.md
+├── LA28-urban-heat-analysis.ipynb
+├── LICENSE
+└── .gitignore
+```
+
+## About the Data
+The datasets used in this analysis include one on the LA28 facilities, another with the Landsat Collection 2 Level-2 surface temperature, and a third with the U.S. Census Bureau’s 2026 TIGER/Line shapefiles for LA urban areas.
+
+#### LA28 facilities
+
+A CSV file with the 19 permanent, on-land LA28 competition facilities in the Los Angeles area, with their approximate coordinates. The list comes from the [official LA28 venue list](https://la28.org/en/games-plan/venues.html), cross-referenced with the venue statuses on [Wikipedia](https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics). It includes stadiums and arenas (e.g. SoFi Stadium, Crypto.com Arena, the Rose Bowl, Dodger Stadium) and other permanent sites such as Riviera Country Club, Santa Anita Park and the Fairplex. It leaves out:
+
+- temporary venues (e.g. Venice Beach, Sepulveda Basin), since Landsat can only see what is built today;
+
+- water venues (e.g. the Port of Los Angeles, Long Beach Marine Stadium), since over water Landsat measures the water surface;
+
+- venues outside the Los Angeles area (e.g. Trestles, Oklahoma City, and the football stadiums in other cities).
+
+The CSV file (`la28-facilities.csv`) can be found in the [course data directory](https://drive.google.com/drive/folders/1USqhiMLyN8GE05B8WJmHabviJGnmAsLP).
+
+#### Landsat Collection 2 Level-2 surface temperature
+
+Access the landsat-c2-l2 collection from the Microsoft Planetary Computer STAC catalog [2]. You will use the surface temperature asset (lwir11). Pixels are 30 m, resampled from the thermal sensor’s native 100 m resolution.
+
+#### The U.S. Census Bureau’s 2026 TIGER/Line shapefiles for LA urban areas
+
+The Census defines urban areas as densely developed territory, so the average temperature over this polygon represents the city people live in, without the mountains, desert or ocean that a county or city boundary would include. This is the reference area you will compare each facility to. The name for the LA area is Los Angeles–Long Beach–Anaheim, CA.
+
+## Author
+Sarah A. Hinkley: [GitHub Profile](https://github.com/sarahhinkley)
+
+## References
+Galaz García, C. (2025). *EDS 220: Working with environmental datasets [Course website]. Bren School of Environmental Science & Management, University of California, Santa Barbara.* https://meds-eds-220.github.io/MEDS-eds-220-course/
+
+LA28. (n.d.). *Venues.* Retrieved November 24, 2026, from https://la28.org/en/games-plan/venues.html
+
+U.S. Census Bureau. (2026). TIGER/Line shapefiles [Dataset]. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html
+
+Microsoft. (n.d.). Landsat Collection 2 Level-2. *Microsoft Planetary Computer.* https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+
+Venues of the 2028 Summer Olympics and Paralympics. (2026, November 24). *Wikipedia.* https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics
