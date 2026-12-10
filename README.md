@@ -1,6 +1,9 @@
 # Urban Heat around Los Angeles 2028 Olympic Facilities
 <p align="center">
-<img width="678" height="452" alt="la28-olympics" src="https://github.com/user-attachments/assets/43a0f6da-1674-43b8-b439-5e4c481b7861" />
+<img width="1920" height="1080" alt="la-olympics" src="https://github.com/user-attachments/assets/884f140d-4d39-4716-a3b0-f84e739c83cd" />
+</p>
+<p align ="center">
+<a href ="https://www.ksl.com/article/51597745/with-2-years-to-go-los-angeles-memorial-coliseum-prepares-to-make-olympic-history">Source: KSL</a>
 </p>
 
 ## About
