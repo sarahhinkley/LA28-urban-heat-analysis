@@ -28,7 +28,7 @@ The datasets used in this analysis include one on the LA28 facilities, another w
 
 #### LA28 facilities
 
-The data used in this analysis includes 19 permanent, on-land LA28 competition facilities in the Los Angeles area, with their approximate coordinates. The list comes from the [official LA28 venue list](https://la28.org/en/games-plan/venues.html), cross-referenced with the venue statuses on [Wikipedia](https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics). It includes stadiums and arenas (e.g. SoFi Stadium, Crypto.com Arena, the Rose Bowl, Dodger Stadium) and other sites such as Riviera Country Club, Santa Anita Park and the Fairplex. It leaves out:
+The data used in this analysis includes 19 permanent, on-land LA28 competition facilities in the Los Angeles area, with their approximate coordinates. The list comes from the [official LA28 venue list](https://la28.org/en/games-plan/venues.html), cross-referenced with the venue statuses on [Wikipedia](https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics). The data excludes:
 
 - temporary venues (e.g. Venice Beach, Sepulveda Basin), since Landsat can only see what is built today;
 
@@ -50,12 +50,14 @@ The U.S. Census Bureau publishes a shapefile of all urban areas, which are defin
 Sarah A. Hinkley: [GitHub Profile](https://github.com/sarahhinkley)
 
 ## References
-Galaz García, C. (2025). *EDS 220: Working with environmental datasets [Course website]. Bren School of Environmental Science & Management, University of California, Santa Barbara.* https://meds-eds-220.github.io/MEDS-eds-220-course/
+Cabrero, Alex. (2026, July 14). *With 2 years to go, Los Angeles Memorial Coliseum prepares to make Olympic history*. KSL. https://www.ksl.com/article/51597745/with-2-years-to-go-los-angeles-memorial-coliseum-prepares-to-make-olympic-history 
+
+Galaz García, C. (2025). *EDS 220: Working with environmental datasets* [Course website]. Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
 
 LA28. (n.d.). *Venues.* Retrieved November 24, 2026, from https://la28.org/en/games-plan/venues.html
 
-U.S. Census Bureau. (2026). TIGER/Line shapefiles [Dataset]. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html
+Microsoft. (n.d.). *Landsat Collection 2 Level-2.* Microsoft Planetary Computer. Retrieved November 24, 2026, from https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
 
-Microsoft. (n.d.). Landsat Collection 2 Level-2. *Microsoft Planetary Computer.* https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+U.S. Census Bureau. (2026). *TIGER/Line shapefiles* [Dataset]. U.S. Department of Commerce. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html
 
-Venues of the 2028 Summer Olympics and Paralympics. (2026, November 24). *Wikipedia.* https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics
+*Venues of the 2028 Summer Olympics and Paralympics.* (2026, November 24). In *Wikipedia.* https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics
